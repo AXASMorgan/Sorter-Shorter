@@ -1,0 +1,72 @@
+# Turkish translation for Sorter Shorter
+# Copyright (C) 2024
+# This file is distributed under the same license as the Sorter Shorter package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Sorter Shorter\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2024-01-28 21:00+0300\n"
+"PO-Revision-Date: 2024-01-28 21:00+0300\n"
+"Last-Translator: \n"
+"Language-Team: Turkish\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: extension.js:40
+msgid "Games"
+msgstr "Oyunlar"
+
+#: extension.js:41
+msgid "Internet"
+msgstr "İnternet"
+
+#: extension.js:42
+msgid "Office"
+msgstr "Ofis"
+
+#: extension.js:43
+msgid "Graphics"
+msgstr "Grafik"
+
+#: extension.js:44
+msgid "Multimedia"
+msgstr "Çoklu Ortam"
+
+#: extension.js:45
+msgid "System"
+msgstr "Sistem"
+
+#: extension.js:46
+msgid "Development"
+msgstr "Geliştirme"
+
+#: extension.js:47
+msgid "Utilities"
+msgstr "Araçlar"
+
+#: extension.js:48
+msgid "Science"
+msgstr "Bilim"
+
+#: extension.js:49
+msgid "Education"
+msgstr "Eğitim"
+
+#: prefs.js:13
+msgid "General Settings"
+msgstr "Genel Ayarlar"
+
+#: prefs.js:14
+msgid "Configure how applications are sorted."
+msgstr "Uygulamaların nasıl sıralanacağını yapılandırın."
+
+#: prefs.js:19
+msgid "Automatic Categorization"
+msgstr "Otomatik Kategorilendirme"
+
+#: prefs.js:20
+msgid "Sort applications automatically based on their desktop file categories."
+msgstr "Uygulamaları masaüstü dosyası kategorilerine göre otomatik sırala."

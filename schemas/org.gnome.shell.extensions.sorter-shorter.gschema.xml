@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist gettext-domain="sorter-shorter">
+  <schema id="org.gnome.shell.extensions.sorter-shorter" path="/org/gnome/shell/extensions/sorter-shorter/">
+    <key name="auto-categorize" type="b">
+      <default>true</default>
+      <summary>Enable automatic categorization</summary>
+      <description>Automatically sort apps into folders based on XDG categories.</description>
+    </key>
+    <key name="ignored-categories" type="as">
+      <default>[]</default>
+      <summary>Ignored Categories</summary>
+      <description>List of categories to ignore.</description>
+    </key>
+  </schema>
+</schemalist>

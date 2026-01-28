@@ -1,0 +1,11 @@
+{
+  "name": "Sorter Shorter",
+  "description": "Automatically sorts applications into category folders in the App Grid.",
+  "uuid": "sorter-shorter@example.com",
+  "shell-version": [
+    "49"
+  ],
+  "url": "https://example.com",
+  "settings-schema": "org.gnome.shell.extensions.sorter-shorter",
+  "gettext-domain": "sorter-shorter"
+}
